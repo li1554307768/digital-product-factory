@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digital-product-factory"
+version = "0.1.0"
+description = "An open-source CLI for turning structured product briefs into review-ready digital-product starter packs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Yufeng Li"}]
+keywords = ["digital-products", "automation", "creator-tools", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/li1554307768/digital-product-factory"
+Issues = "https://github.com/li1554307768/digital-product-factory/issues"
+
+[project.scripts]
+dpf = "digital_product_factory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
